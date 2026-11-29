@@ -1,13 +1,13 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.novig.com": 192
+  "api.novig.com": 256
  },
  "deferred": {},
  "errors": [],
  "final_pause": {
   "api.elections.kalshi.com": 0.07,
-  "api.novig.com": 0.5974715,
+  "api.novig.com": 0.45,
   "clob.polymarket.com": 0.05,
   "data-api.polymarket.com": 0.08,
   "data.novig.com": 0.2,
@@ -19,25 +19,30 @@
  "job": "novig-1",
  "notes": {
   "book_depth": 20,
-  "events_listed": 68,
-  "events_mine": 15
+  "events_listed": 67,
+  "events_mine": 16
  },
  "rate_limit_waits": {
-  "api.novig.com": 4
+  "api.novig.com": 5
  },
- "seconds": 91.2,
- "started": "2026-11-29T21:45:39Z",
+ "seconds": 122.5,
+ "started": "2026-11-29T22:11:30Z",
  "written": {
-  "book": 81,
-  "book_same": 88,
+  "book": 97,
+  "book_same": 130,
+  "event": 1,
   "event_same": 15,
-  "list": 80,
-  "list_same": 142,
+  "list": 184,
+  "list_same": 79,
   "markets_CHAMPIONSHIP_WINNER": 104,
   "markets_MONEY": 14,
-  "markets_SPREAD": 47,
-  "markets_TOTAL": 57,
-  "tape_newest_first": 2,
-  "trade": 8
+  "markets_MONEY_1H": 1,
+  "markets_SPREAD": 60,
+  "markets_SPREAD_1H": 2,
+  "markets_TEAM_TOTAL": 4,
+  "markets_TOTAL": 76,
+  "markets_TOTAL_1H": 2,
+  "tape_newest_first": 5,
+  "trade": 22
  }
 }
