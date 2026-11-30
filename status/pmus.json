@@ -1,12 +1,10 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "gateway.polymarket.us": 986
+  "gateway.polymarket.us": 470
  },
  "deferred": {},
- "errors": [
-  "book tsc-cbb-bing-fairdk-2026-11-30-136pt5: HTTPError: HTTP Error 404: Not Found"
- ],
+ "errors": [],
  "final_pause": {
   "api.elections.kalshi.com": 0.07,
   "api.novig.com": 0.45,
@@ -27,16 +25,15 @@
   ]
  },
  "rate_limit_waits": {},
- "seconds": 101.1,
- "started": "2026-11-30T12:19:38Z",
+ "seconds": 36.3,
+ "started": "2026-11-30T12:33:33Z",
  "written": {
-  "book": 470,
-  "book_same": 453,
-  "errors": 1,
+  "book": 353,
+  "book_same": 55,
   "event_same": 564,
   "events_full": 55,
-  "list": 300,
-  "list_same": 1337,
+  "list": 108,
+  "list_same": 1529,
   "markets_basketball_game_race_to_points": 520,
   "markets_basketball_team_full_game_spread": 242,
   "markets_basketball_team_full_game_total": 251,
