@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.novig.com": 387
+  "api.novig.com": 539
  },
  "deferred": {},
  "errors": [],
@@ -23,26 +23,27 @@
   "events_mine": 36
  },
  "rate_limit_waits": {
-  "api.novig.com": 8
+  "api.novig.com": 12
  },
- "seconds": 185.7,
- "started": "2026-12-04T21:25:12Z",
+ "seconds": 260.9,
+ "started": "2026-12-04T21:45:09Z",
  "written": {
-  "book": 307,
-  "book_same": 23,
-  "event_same": 36,
-  "list": 283,
-  "list_same": 295,
+  "book": 339,
+  "book_same": 131,
+  "event": 1,
+  "event_same": 35,
+  "list": 423,
+  "list_same": 216,
   "markets_CHAMPIONSHIP_WINNER": 104,
   "markets_MONEY": 34,
   "markets_MONEY_1H": 3,
-  "markets_SPREAD": 145,
+  "markets_SPREAD": 171,
   "markets_SPREAD_1H": 19,
-  "markets_TEAM_TOTAL": 28,
+  "markets_TEAM_TOTAL": 29,
   "markets_TEAM_TOTAL_1H": 16,
-  "markets_TOTAL": 219,
+  "markets_TOTAL": 253,
   "markets_TOTAL_1H": 10,
-  "tape_newest_first": 11,
-  "trade": 74
+  "tape_newest_first": 19,
+  "trade": 89
  }
 }
