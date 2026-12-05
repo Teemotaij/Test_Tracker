@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.novig.com": 126
+  "api.novig.com": 185
  },
  "deferred": {},
  "errors": [],
@@ -19,28 +19,27 @@
  "job": "novig_tennis-1",
  "notes": {
   "book_depth": 20,
-  "events_listed": 14,
+  "events_listed": 13,
   "events_mine": 7
  },
  "rate_limit_waits": {
-  "api.novig.com": 2
+  "api.novig.com": 3
  },
- "seconds": 59.2,
- "started": "2026-12-05T10:26:57Z",
+ "seconds": 87.5,
+ "started": "2026-12-05T10:47:43Z",
  "written": {
-  "book": 35,
-  "book_same": 79,
-  "event_same": 7,
-  "list": 18,
-  "list_same": 155,
+  "book": 42,
+  "book_same": 131,
+  "event": 1,
+  "event_same": 6,
+  "list": 83,
+  "list_same": 90,
   "markets_FIRST_SET_MONEYLINE": 6,
   "markets_MONEY": 6,
   "markets_SET_SPREAD": 8,
   "markets_SPREAD": 52,
   "markets_TOTAL": 36,
   "markets_TOTAL_SETS": 6,
-  "markets_WINNER": 59,
-  "tape_newest_first": 1,
-  "trade": 8
+  "markets_WINNER": 59
  }
 }
