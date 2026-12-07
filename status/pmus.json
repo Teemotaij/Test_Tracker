@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "gateway.polymarket.us": 793
+  "gateway.polymarket.us": 621
  },
  "deferred": {},
  "errors": [],
@@ -25,19 +25,20 @@
   ]
  },
  "rate_limit_waits": {},
- "seconds": 49.1,
- "started": "2026-12-07T04:45:48Z",
+ "seconds": 71.6,
+ "started": "2026-12-07T05:15:35Z",
  "written": {
-  "book": 496,
-  "book_same": 240,
+  "book": 555,
+  "book_same": 8,
+  "event": 46,
   "event_same": 495,
   "events_full": 51,
-  "list": 374,
-  "list_same": 1380,
+  "list": 520,
+  "list_same": 1281,
   "markets_basketball_game_race_to_points": 460,
   "markets_basketball_team_full_game_spread": 352,
-  "markets_basketball_team_full_game_total": 363,
-  "markets_basketball_team_full_game_winner": 495,
+  "markets_basketball_team_full_game_total": 364,
+  "markets_basketball_team_full_game_winner": 541,
   "markets_basketball_team_total_points": 84,
   "sports": 1
  }
