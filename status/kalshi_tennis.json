@@ -1,12 +1,12 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.elections.kalshi.com": 120
+  "api.elections.kalshi.com": 140
  },
  "deferred": {},
  "errors": [],
  "final_pause": {
-  "api.elections.kalshi.com": 0.13390966703388546,
+  "api.elections.kalshi.com": 0.1325128904825728,
   "api.novig.com": 0.45,
   "clob.polymarket.com": 0.05,
   "data-api.polymarket.com": 0.08,
@@ -18,20 +18,20 @@
  },
  "job": "kalshi_tennis",
  "notes": {
-  "markets_open": 80
+  "markets_open": 76
  },
  "rate_limit_waits": {
-  "api.elections.kalshi.com": 2
+  "api.elections.kalshi.com": 3
  },
- "seconds": 16.3,
- "started": "2026-12-08T17:49:46Z",
+ "seconds": 22.0,
+ "started": "2026-12-08T18:19:46Z",
  "written": {
-  "book": 74,
-  "list": 73,
-  "list_same": 7,
-  "markets_KXATPCHALLENGERMATCH": 56,
+  "book": 72,
+  "list": 71,
+  "list_same": 5,
+  "markets_KXATPCHALLENGERMATCH": 52,
   "markets_KXATPMATCH": 24,
-  "tape_newest_first": 33,
-  "trade": 13975
+  "tape_newest_first": 35,
+  "trade": 32618
  }
 }
