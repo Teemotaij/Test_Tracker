@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.elections.kalshi.com": 59
+  "api.elections.kalshi.com": 61
  },
  "deferred": {},
  "errors": [],
@@ -18,17 +18,18 @@
  },
  "job": "kalshi_tennis",
  "notes": {
-  "markets_open": 40
+  "markets_open": 38
  },
  "rate_limit_waits": {},
- "seconds": 4.8,
- "started": "2026-12-09T17:48:43Z",
+ "seconds": 10.6,
+ "started": "2026-12-09T18:20:18Z",
  "written": {
-  "book": 40,
-  "list": 40,
-  "markets_KXATPCHALLENGERMATCH": 20,
+  "book": 37,
+  "list": 37,
+  "list_same": 1,
+  "markets_KXATPCHALLENGERMATCH": 18,
   "markets_KXATPMATCH": 20,
-  "tape_newest_first": 14,
-  "trade": 4855
+  "tape_newest_first": 16,
+  "trade": 6581
  }
 }
