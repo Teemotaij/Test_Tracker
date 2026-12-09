@@ -1,12 +1,12 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.elections.kalshi.com": 783
+  "api.elections.kalshi.com": 1000
  },
  "deferred": {},
  "errors": [],
  "final_pause": {
-  "api.elections.kalshi.com": 0.11499278745215503,
+  "api.elections.kalshi.com": 0.1290297040849964,
   "api.novig.com": 0.45,
   "clob.polymarket.com": 0.05,
   "data-api.polymarket.com": 0.08,
@@ -18,25 +18,25 @@
  },
  "job": "kalshi",
  "notes": {
-  "markets_open": 1734
+  "markets_open": 1736
  },
  "rate_limit_waits": {
-  "api.elections.kalshi.com": 2
+  "api.elections.kalshi.com": 5
  },
- "seconds": 63.5,
- "started": "2026-12-09T09:47:26Z",
+ "seconds": 90.7,
+ "started": "2026-12-09T10:15:36Z",
  "written": {
-  "book": 710,
-  "book_same": 23,
-  "list": 535,
-  "list_same": 1199,
+  "book": 881,
+  "book_same": 7,
+  "list": 794,
+  "list_same": 942,
   "markets_KXNCAAMB1HSPREAD": 78,
   "markets_KXNCAAMB1HTOTAL": 78,
   "markets_KXNCAAMBGAME": 326,
-  "markets_KXNCAAMBSPREAD": 521,
+  "markets_KXNCAAMBSPREAD": 522,
   "markets_KXNCAAMBTEAMTOTAL": 120,
-  "markets_KXNCAAMBTOTAL": 611,
-  "tape_newest_first": 38,
-  "trade": 77
+  "markets_KXNCAAMBTOTAL": 612,
+  "tape_newest_first": 97,
+  "trade": 314
  }
 }
