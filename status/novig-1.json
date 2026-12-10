@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.novig.com": 244
+  "api.novig.com": 111
  },
  "deferred": {},
  "errors": [],
@@ -19,27 +19,26 @@
  "job": "novig-1",
  "notes": {
   "book_depth": 20,
-  "events_listed": 116,
+  "events_listed": 115,
   "events_mine": 26
  },
  "rate_limit_waits": {
-  "api.novig.com": 5
+  "api.novig.com": 1
  },
- "seconds": 116.7,
- "started": "2026-12-10T02:22:52Z",
+ "seconds": 51.3,
+ "started": "2026-12-10T02:37:19Z",
  "written": {
-  "book": 113,
-  "book_same": 94,
-  "event": 2,
-  "event_same": 24,
-  "list": 197,
-  "list_same": 45,
+  "book": 78,
+  "book_same": 1,
+  "event_same": 26,
+  "list": 69,
+  "list_same": 173,
   "markets_CHAMPIONSHIP_WINNER": 104,
   "markets_MONEY": 25,
   "markets_SPREAD": 40,
   "markets_TEAM_TOTAL": 17,
   "markets_TOTAL": 56,
-  "tape_newest_first": 5,
-  "trade": 10
+  "tape_newest_first": 4,
+  "trade": 22
  }
 }
