@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.elections.kalshi.com": 60
+  "api.elections.kalshi.com": 63
  },
  "deferred": {},
  "errors": [],
@@ -21,15 +21,16 @@
   "markets_open": 48
  },
  "rate_limit_waits": {},
- "seconds": 4.4,
- "started": "2026-12-11T09:33:18Z",
+ "seconds": 5.6,
+ "started": "2026-12-11T09:47:15Z",
  "written": {
-  "book": 48,
-  "list": 40,
-  "list_same": 8,
+  "book": 47,
+  "book_same": 1,
+  "list": 32,
+  "list_same": 16,
   "markets_KXATPCHALLENGERMATCH": 40,
   "markets_KXATPMATCH": 8,
-  "tape_newest_first": 8,
-  "trade": 21
+  "tape_newest_first": 11,
+  "trade": 12
  }
 }
