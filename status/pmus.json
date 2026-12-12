@@ -1,11 +1,9 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "gateway.polymarket.us": 5391
+  "gateway.polymarket.us": 5273
  },
- "deferred": {
-  "books": 68
- },
+ "deferred": {},
  "errors": [],
  "final_pause": {
   "api.elections.kalshi.com": 0.07,
@@ -27,15 +25,15 @@
   ]
  },
  "rate_limit_waits": {},
- "seconds": 770.1,
- "started": "2026-12-12T10:46:00Z",
+ "seconds": 383.8,
+ "started": "2026-12-12T11:12:14Z",
  "written": {
-  "book": 3582,
-  "book_same": 1687,
+  "book": 3757,
+  "book_same": 1394,
   "event_same": 501,
   "events_full": 115,
-  "list": 869,
-  "list_same": 5807,
+  "list": 1216,
+  "list_same": 5460,
   "markets_basketball_game_race_to_points": 960,
   "markets_basketball_team_first_half_spread": 15,
   "markets_basketball_team_first_half_total": 15,
