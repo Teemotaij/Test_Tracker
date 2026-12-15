@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "gateway.polymarket.us": 4692
+  "gateway.polymarket.us": 12678
  },
  "deferred": {},
  "errors": [],
@@ -18,32 +18,32 @@
  },
  "job": "pmus",
  "notes": {
-  "fast_markets": 1484,
-  "fast_sweeps": 1,
+  "fast_markets": 2098,
+  "fast_sweeps": 4,
   "leagues": [
    "cbb"
   ]
  },
  "rate_limit_waits": {},
- "seconds": 765.2,
- "started": "2026-12-15T21:46:07Z",
+ "seconds": 765.1,
+ "started": "2026-12-15T22:14:13Z",
  "written": {
-  "bbo": 556,
-  "bbo_same": 143,
-  "book": 3265,
-  "book_same": 649,
+  "bbo": 4434,
+  "bbo_same": 3793,
+  "book": 4125,
+  "book_same": 244,
   "event": 2,
   "event_same": 435,
-  "events_full": 73,
-  "list": 1728,
-  "list_same": 3064,
+  "events_full": 76,
+  "list": 3208,
+  "list_same": 2150,
   "markets_basketball_game_race_to_points": 600,
   "markets_basketball_team_first_half_spread": 175,
   "markets_basketball_team_first_half_total": 175,
-  "markets_basketball_team_full_game_spread": 1559,
-  "markets_basketball_team_full_game_total": 1636,
+  "markets_basketball_team_full_game_spread": 1786,
+  "markets_basketball_team_full_game_total": 1867,
   "markets_basketball_team_full_game_winner": 437,
-  "markets_basketball_team_total_points": 210,
+  "markets_basketball_team_total_points": 318,
   "sports": 1
  }
 }
