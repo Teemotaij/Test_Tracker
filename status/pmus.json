@@ -1,10 +1,12 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "gateway.polymarket.us": 1074
+  "gateway.polymarket.us": 889
  },
  "deferred": {},
- "errors": [],
+ "errors": [
+  "book tsc-cbb-nal-mhst-2026-12-15-151pt5: HTTPError: HTTP Error 404: Not Found"
+ ],
  "final_pause": {
   "api.elections.kalshi.com": 0.07,
   "api.novig.com": 0.45,
@@ -25,21 +27,22 @@
   ]
  },
  "rate_limit_waits": {},
- "seconds": 118.5,
- "started": "2026-12-15T04:48:48Z",
+ "seconds": 58.1,
+ "started": "2026-12-15T05:16:54Z",
  "written": {
-  "book": 823,
-  "book_same": 178,
-  "event": 2,
+  "book": 801,
+  "book_same": 15,
+  "errors": 1,
+  "event": 55,
   "event_same": 382,
-  "events_full": 68,
-  "list": 525,
-  "list_same": 2630,
+  "events_full": 66,
+  "list": 739,
+  "list_same": 2346,
   "markets_basketball_game_race_to_points": 600,
-  "markets_basketball_team_full_game_spread": 960,
-  "markets_basketball_team_full_game_total": 989,
-  "markets_basketball_team_full_game_winner": 384,
-  "markets_basketball_team_total_points": 222,
+  "markets_basketball_team_full_game_spread": 906,
+  "markets_basketball_team_full_game_total": 932,
+  "markets_basketball_team_full_game_winner": 437,
+  "markets_basketball_team_total_points": 210,
   "sports": 1
  }
 }
