@@ -5,7 +5,7 @@
  },
  "deferred": {},
  "errors": [
-  "gamma events: HTTPError: HTTP Error 406: Not Acceptable"
+  "gamma events: HTTPError: HTTP Error 403: Forbidden"
  ],
  "final_pause": {
   "api.elections.kalshi.com": 0.07,
@@ -23,8 +23,8 @@
   "events": 0
  },
  "rate_limit_waits": {},
- "seconds": 0.1,
- "started": "2026-12-16T07:25:51Z",
+ "seconds": 0.2,
+ "started": "2026-12-16T07:45:29Z",
  "written": {
   "errors": 1
  }
