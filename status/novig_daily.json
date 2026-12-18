@@ -1,7 +1,7 @@
 {
  "budget_s": 1200.0,
  "calls": {
-  "data.novig.com": 33
+  "data.novig.com": 35
  },
  "deferred": {},
  "errors": [],
@@ -497,12 +497,42 @@
    ],
    "trades": 72728,
    "trades_all_sports": 996893
+  },
+  "2026-12-17": {
+   "market_cols": [
+    "date",
+    "marketId",
+    "reportTicker",
+    "openInterest",
+    "dailyVolume",
+    "open",
+    "high",
+    "low",
+    "close",
+    "status"
+   ],
+   "markets": 1048,
+   "trade_cols": [
+    "timestamp",
+    "outcomeId",
+    "marketId",
+    "contractSeries",
+    "league",
+    "marketType",
+    "tradeType",
+    "legs",
+    "cost",
+    "qty",
+    "side"
+   ],
+   "trades": 60989,
+   "trades_all_sports": 593004
   }
  },
  "rate_limit_waits": {},
- "seconds": 59.5,
- "started": "2026-12-18T09:38:14Z",
+ "seconds": 73.4,
+ "started": "2026-12-18T17:39:19Z",
  "written": {
-  "daily_index_same": 1
+  "daily_index": 1
  }
 }
