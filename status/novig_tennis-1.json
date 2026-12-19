@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.novig.com": 60
+  "api.novig.com": 25
  },
  "deferred": {},
  "errors": [],
@@ -23,21 +23,22 @@
   "events_mine": 4
  },
  "rate_limit_waits": {},
- "seconds": 26.6,
- "started": "2026-12-19T22:11:44Z",
+ "seconds": 10.9,
+ "started": "2026-12-19T22:27:21Z",
  "written": {
-  "book": 12,
-  "book_same": 42,
-  "event": 1,
-  "event_same": 3,
-  "list": 45,
-  "list_same": 172,
+  "book": 10,
+  "book_same": 8,
+  "event_same": 4,
+  "list": 8,
+  "list_same": 209,
   "markets_FIRST_SET_MONEYLINE": 1,
   "markets_MONEY": 1,
   "markets_SET_SPREAD": 1,
   "markets_SPREAD": 8,
   "markets_TOTAL": 6,
   "markets_TOTAL_SETS": 1,
-  "markets_WINNER": 199
+  "markets_WINNER": 199,
+  "tape_newest_first": 1,
+  "trade": 1
  }
 }
