@@ -1,13 +1,13 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.novig.com": 80
+  "api.novig.com": 168
  },
  "deferred": {},
  "errors": [],
  "final_pause": {
   "api.elections.kalshi.com": 0.07,
-  "api.novig.com": 0.46826432057827927,
+  "api.novig.com": 0.45,
   "clob.polymarket.com": 0.05,
   "data-api.polymarket.com": 0.08,
   "data.novig.com": 0.2,
@@ -23,25 +23,23 @@
   "events_mine": 5
  },
  "rate_limit_waits": {
-  "api.novig.com": 1
+  "api.novig.com": 3
  },
- "seconds": 37.1,
- "started": "2026-12-19T15:48:50Z",
+ "seconds": 79.9,
+ "started": "2026-12-19T16:13:09Z",
  "written": {
-  "book": 18,
-  "book_same": 52,
+  "book": 19,
+  "book_same": 139,
   "event": 1,
   "event_same": 4,
-  "list": 49,
-  "list_same": 186,
+  "list": 55,
+  "list_same": 180,
   "markets_FIRST_SET_MONEYLINE": 2,
   "markets_MONEY": 2,
   "markets_SET_SPREAD": 2,
   "markets_SPREAD": 15,
   "markets_TOTAL": 13,
   "markets_TOTAL_SETS": 2,
-  "markets_WINNER": 199,
-  "tape_newest_first": 1,
-  "trade": 3
+  "markets_WINNER": 199
  }
 }
