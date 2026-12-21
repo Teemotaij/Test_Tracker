@@ -1,12 +1,10 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "gateway.polymarket.us": 1
+  "gateway.polymarket.us": 4209
  },
  "deferred": {},
- "errors": [
-  "pass: HTTPError: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "final_pause": {
   "api.elections.kalshi.com": 0.07,
   "api.novig.com": 0.45,
@@ -19,11 +17,28 @@
   "sports.core.api.espn.com": 0.03
  },
  "job": "pmus",
- "notes": {},
+ "notes": {
+  "fast_markets": 0,
+  "fast_sweeps": 0,
+  "leagues": [
+   "cbb"
+  ]
+ },
  "rate_limit_waits": {},
- "seconds": 0.1,
- "started": "2026-12-21T06:26:48Z",
+ "seconds": 254.0,
+ "started": "2026-12-21T06:53:38Z",
  "written": {
-  "errors": 1
+  "book": 3970,
+  "book_same": 119,
+  "event_same": 473,
+  "events_full": 114,
+  "list": 1692,
+  "list_same": 2397,
+  "markets_basketball_game_race_to_points": 1000,
+  "markets_basketball_team_full_game_spread": 1132,
+  "markets_basketball_team_full_game_total": 1214,
+  "markets_basketball_team_full_game_winner": 473,
+  "markets_basketball_team_total_points": 270,
+  "sports": 1
  }
 }
