@@ -2,7 +2,7 @@
  "budget_s": 780.0,
  "calls": {
   "site.api.espn.com": 5,
-  "sports.core.api.espn.com": 7
+  "sports.core.api.espn.com": 6
  },
  "deferred": {},
  "errors": [],
@@ -22,11 +22,12 @@
   "games": 97
  },
  "rate_limit_waits": {},
- "seconds": 2.0,
- "started": "2026-12-23T20:26:13Z",
+ "seconds": 1.7,
+ "started": "2026-12-23T20:45:51Z",
  "written": {
-  "event": 2,
-  "event_same": 95,
-  "odds_same": 7
+  "event": 4,
+  "event_same": 93,
+  "odds": 1,
+  "odds_same": 5
  }
 }
