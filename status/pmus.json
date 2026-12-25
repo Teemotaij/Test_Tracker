@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "gateway.polymarket.us": 20
+  "gateway.polymarket.us": 100
  },
  "deferred": {},
  "errors": [],
@@ -25,13 +25,14 @@
   ]
  },
  "rate_limit_waits": {},
- "seconds": 2.8,
- "started": "2026-12-25T02:45:05Z",
+ "seconds": 7.1,
+ "started": "2026-12-25T03:13:41Z",
  "written": {
-  "book": 14,
+  "book": 92,
+  "book_same": 2,
   "event_same": 485,
-  "list": 14,
-  "list_same": 471,
+  "list": 12,
+  "list_same": 473,
   "markets_basketball_team_full_game_winner": 485,
   "sports": 1
  }
