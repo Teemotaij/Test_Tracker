@@ -2,7 +2,7 @@
  "budget_s": 780.0,
  "calls": {
   "site.api.espn.com": 5,
-  "sports.core.api.espn.com": 4
+  "sports.core.api.espn.com": 40
  },
  "deferred": {},
  "errors": [],
@@ -19,13 +19,15 @@
  },
  "job": "espn",
  "notes": {
-  "games": 14
+  "games": 40
  },
  "rate_limit_waits": {},
- "seconds": 1.5,
- "started": "2026-12-25T04:45:58Z",
+ "seconds": 7.8,
+ "started": "2026-12-25T05:12:29Z",
  "written": {
-  "event_same": 14,
+  "event": 36,
+  "event_same": 4,
+  "odds": 36,
   "odds_same": 4
  }
 }
