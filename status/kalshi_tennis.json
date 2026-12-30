@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.elections.kalshi.com": 4
+  "api.elections.kalshi.com": 6
  },
  "deferred": {},
  "errors": [],
@@ -18,10 +18,14 @@
  },
  "job": "kalshi_tennis",
  "notes": {
-  "markets_open": 0
+  "markets_open": 2
  },
  "rate_limit_waits": {},
  "seconds": 0.4,
- "started": "2026-12-30T20:48:16Z",
- "written": {}
+ "started": "2026-12-30T21:13:18Z",
+ "written": {
+  "book": 2,
+  "list": 2,
+  "markets_KXWTAMATCH": 2
+ }
 }
