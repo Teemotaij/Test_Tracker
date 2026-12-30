@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.novig.com": 55
+  "api.novig.com": 90
  },
  "deferred": {},
  "errors": [],
@@ -22,11 +22,13 @@
   "events_listed": 6,
   "events_mine": 3
  },
- "rate_limit_waits": {},
- "seconds": 24.4,
- "started": "2026-12-30T03:14:55Z",
+ "rate_limit_waits": {
+  "api.novig.com": 1
+ },
+ "seconds": 41.5,
+ "started": "2026-12-30T03:30:29Z",
  "written": {
-  "book_same": 50,
+  "book_same": 84,
   "event": 1,
   "event_same": 2,
   "list": 50,
