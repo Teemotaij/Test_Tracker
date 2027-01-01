@@ -1,7 +1,7 @@
 {
  "budget_s": 780.0,
  "calls": {
-  "api.novig.com": 375
+  "api.novig.com": 448
  },
  "deferred": {},
  "errors": [],
@@ -23,16 +23,17 @@
   "events_mine": 24
  },
  "rate_limit_waits": {
-  "api.novig.com": 8
+  "api.novig.com": 10
  },
- "seconds": 180.5,
- "started": "2027-01-01T19:46:05Z",
+ "seconds": 216.6,
+ "started": "2027-01-01T20:11:37Z",
  "written": {
-  "book": 126,
-  "book_same": 212,
-  "event_same": 24,
-  "list": 76,
-  "list_same": 541,
+  "book": 136,
+  "book_same": 269,
+  "event": 3,
+  "event_same": 21,
+  "list": 290,
+  "list_same": 327,
   "markets_FIRST_SET_MONEYLINE": 21,
   "markets_MONEY": 21,
   "markets_PLAYER_GAMES_WON": 52,
@@ -41,7 +42,7 @@
   "markets_TOTAL": 121,
   "markets_TOTAL_SETS": 21,
   "markets_WINNER": 200,
-  "tape_newest_first": 2,
-  "trade": 3
+  "tape_newest_first": 6,
+  "trade": 21
  }
 }
